@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>부동산 실거래가 조회</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>부동산 전월세 실거래가 조회</h2>
+
+    <form action="/search" method="post">
+
+        <label>실거래가 유형</label>
+        <select name="tp" required>
+            <option>아파트</option>
+            <option>연립다세대</option>
+            <option>단독다가구</option>
+            <option>오피스텔</option>
+        </select>
+
+        <label>주소 방식</label>
+        <select name="addr">
+            <option>지번</option>
+            <option>도로명</option>
+        </select>
+
+        <label>시도</label>
+        <input type="text" name="sido" placeholder="서울특별시" required>
+
+        <label>시군구</label>
+        <input type="text" name="sigungu" placeholder="광진구" required>
+
+        <label>도로명</label>
+        <input type="text" name="road" placeholder="자양로" required>
+
+        <label>단지명</label>
+        <input type="text" name="bldg" placeholder="광남캐스빌" required>
+
+        <button type="submit">조회하기</button>
+
+    </form>
+</div>
+
+</body>
+</html>
